@@ -1,6 +1,6 @@
-# Spot Freeze Deployment
+# SpotFreeze Photography Deployment
 
-Spot Freeze is deployed as two services.
+SpotFreeze Photography is deployed as two services.
 
 ## Frontend on Vercel
 
