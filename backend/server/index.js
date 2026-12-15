@@ -62,7 +62,7 @@ const seed = {
     { id: "gal-baby", title: "Baby Shoot", image: "/images/babyshoot.jpeg", category: "Portrait", featured: true },
   ],
   testimonials: [
-    { id: "t-1", name: "Varalakshmi & Karthik", event: "Wedding Album", quote: "The pictures turned out beautiful. We are so glad we chose Spot Freeze.", active: true },
+    { id: "t-1", name: "Varalakshmi & Karthik", event: "Wedding Album", quote: "The pictures turned out beautiful. We are so glad we chose Spot Freeze Photography.", active: true },
     { id: "t-2", name: "Ashikha & Surya", event: "Pre-Wedding Shoot", quote: "There were so many stunning photos to choose from. The team made it effortless.", active: true },
   ],
   vscoPhotos: [
@@ -147,7 +147,7 @@ async function notifyEnquiry(enquiry) {
   const response = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${resendApiKey}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from: `Spot Freeze website <${senderEmail}>`, to: [notificationEmail], reply_to: enquiry.email || undefined, subject: `New enquiry from ${enquiry.name}`, text: details }),
+    body: JSON.stringify({ from: `Spot Freeze Photography website <${senderEmail}>`, to: [notificationEmail], reply_to: enquiry.email || undefined, subject: `New enquiry from ${enquiry.name}`, text: details }),
   });
   if (!response.ok) throw new Error(`Email provider returned ${response.status}`);
 }
@@ -295,5 +295,5 @@ if (fs.existsSync(distDir)) {
 }
 
 app.listen(port, "0.0.0.0", () => {
-  console.log(`Spot Freeze full-stack server running on http://localhost:${port}`);
+  console.log(`Spot Freeze Photography full-stack server running on http://localhost:${port}`);
 });

@@ -127,7 +127,7 @@ const fallback = {
     { id: "fallback-baby-story", title: "Baby Shoot", image: "/images/babyshoot.jpeg", category: "Portrait" },
   ],
   testimonials: [
-    { id: "fallback-testimonial", name: "Varalakshmi & Karthik", event: "Wedding Album", quote: "The pictures turned out beautiful. We are so glad we chose Spot Freeze." },
+    { id: "fallback-testimonial", name: "Varalakshmi & Karthik", event: "Wedding Album", quote: "The pictures turned out beautiful. We are so glad we chose Spot Freeze Photography." },
   ],
 };
 
@@ -181,7 +181,7 @@ function Navbar({ navigate }) {
     <header className="site-header">
       <button className="brand link-button" onClick={() => navigate("/")}>
         <img src="/images/spot-freeze-logo-4-1-.png" alt="Spot Freeze Photography logo" />
-        <span>Spot Freeze</span>
+        <span>Spot Freeze Photography</span>
       </button>
       <nav className={open ? "nav-links open" : "nav-links"}>
         <button onClick={() => jump("#gallery")}>Work</button>
@@ -215,7 +215,7 @@ function PortfolioPage({ navigate }) {
       <header className="portfolio-page-header">
         <button className="brand link-button" onClick={() => navigate("/")}>
           <img src="/images/spot-freeze-logo-4-1-.png" alt="Spot Freeze Photography logo" />
-          <span>Spot Freeze</span>
+          <span>Spot Freeze Photography</span>
         </button>
         <button className="button ghost" onClick={() => navigate("/contact")}>Reserve a Date</button>
       </header>
@@ -269,14 +269,14 @@ function ContactPage({ navigate }) {
       <header className="contact-page-header">
         <button className="brand link-button" onClick={() => navigate("/")}>
           <img src="/images/spot-freeze-logo-4-1-.png" alt="Spot Freeze Photography logo" />
-          <span>Spot Freeze</span>
+          <span>Spot Freeze Photography</span>
         </button>
         <button className="button ghost" onClick={() => navigate("/")}>Back to website</button>
       </header>
       <section className="contact-page-content">
         <div className="contact-page-intro">
           <img className="contact-page-logo" src="/images/spot-freeze-logo-4-1-.png" alt="Spot Freeze Photography logo" />
-          <h1>Contact Spot Freeze</h1>
+          <h1>Contact Spot Freeze Photography</h1>
           <p>Tell us about your celebration, shoot, or creative project. Our team will get back to you with the next steps.</p>
           <a href="mailto:spotfreezephotography@gmail.com">spotfreezephotography@gmail.com</a>
         </div>
@@ -289,7 +289,7 @@ function ContactPage({ navigate }) {
           <label>Venue or location<input name="venue" /></label>
           <label className="full">Message<textarea name="message" rows="5" placeholder="Tell us a little about what you have in mind." /></label>
           {error && <p className="error-note full">{error}</p>}
-          {sent && <p className="success-note full">Thank you. Your message has been sent to Spot Freeze.</p>}
+          {sent && <p className="success-note full">Thank you. Your message has been sent to Spot Freeze Photography.</p>}
           <button className="button primary full" type="submit">Send Message</button>
         </form>
       </section>
@@ -372,14 +372,14 @@ function PublicSite({ navigate }) {
         </section>
         <section id="packages" className="section muted">
           <div className="section-heading"><p className="eyebrow">Packages</p><h2>Photography packages ready for enquiries and bookings.</h2></div>
-          <div className="process-grid">{packageList.map((item) => <article key={item.id}><span>{item.price}</span><h3>{item.title}</h3><p>{item.features}</p></article>)}</div>
+          <div className="process-grid">{packageList.map((item) => <article key={item.id}><span>{item.price}</span><h3>{item.title}</h3><ul className="package-features">{String(item.features || "").split(";").map((feature, index) => feature.trim() && <li key={`${item.id}-${index}`}>{feature.trim()}</li>)}</ul></article>)}</div>
         </section>
         <section className="section">
           <div className="section-heading"><p className="eyebrow">Client words</p><h2>Here's what our clients say about us.</h2></div>
           <div className="testimonial-grid">{testimonials.map((item) => <figure key={item.id}><blockquote>{item.quote}</blockquote><figcaption><strong>{item.name}</strong><span>{item.event}</span></figcaption></figure>)}</div>
         </section>
         <section id="contact" className="contact-section">
-          <div><p className="eyebrow">Booking enquiry</p><h2>Give us a call or send us a message and we'll get back to you as soon as possible.</h2><p>Admin will review your enquiry and get back to you as soon as possible.</p>{sent && <p className="success-note">Enquiry saved. The Spot Freeze team can now see it in admin.</p>}</div>
+          <div><p className="eyebrow">Booking enquiry</p><h2>Give us a call or send us a message and we'll get back to you as soon as possible.</h2><p>Admin will review your enquiry and get back to you as soon as possible.</p>{sent && <p className="success-note">Enquiry saved. The Spot Freeze Photography team can now see it in admin.</p>}</div>
           <form onSubmit={async (event) => {
             event.preventDefault();
             const form = event.currentTarget;
@@ -436,7 +436,7 @@ function Dashboard({ navigateAdmin }) {
   ];
   return (
     <>
-      <div className="admin-title"><div><p className="eyebrow">Overview</p><h1>Dashboard</h1><p>Spot Freeze management center, shaped like the Sozolen admin flow.</p></div></div>
+      <div className="admin-title"><div><p className="eyebrow">Overview</p><h1>Dashboard</h1><p>Spot Freeze Photography management center.</p></div></div>
       <div className="admin-stats">{cards.map(([label, value, helper, route]) => <button key={label} onClick={() => navigateAdmin(route)}><strong>{value}</strong><span>{label}</span><small>{helper}</small></button>)}</div>
       <div className="admin-columns">
         <section className="admin-card"><h2>Recent Enquiries</h2>{summary.recentEnquiries.length === 0 && <p className="empty">No enquiries yet.</p>}{summary.recentEnquiries.map((item) => <button className="admin-row" key={item.id} onClick={() => navigateAdmin("enquiries")}><b>{item.name}</b><span>{item.eventType} - {item.status}</span><StatusBadge value={item.status} /></button>)}</section>
@@ -664,7 +664,7 @@ function AdminApp({ route, navigate }) {
   return (
     <main className="admin-shell">
       <aside>
-        <button className="brand link-button" onClick={() => navigate("/")}><img src="/images/spot-freeze-logo-4-1-.png" alt="" /><span>Spot Freeze Admin</span></button>
+        <button className="brand link-button" onClick={() => navigate("/")}><img src="/images/spot-freeze-logo-4-1-.png" alt="" /><span>Spot Freeze Photography Admin</span></button>
         <div className="admin-user"><strong>admin</strong><span>Studio manager</span></div>
         {nav.map(([key, label]) => <button key={key} className={section === key || (key === "dashboard" && section === "dashboard") ? "active" : ""} onClick={() => navigateAdmin(key)}>{label}</button>)}
         <button onClick={() => { localStorage.removeItem("spotfreeze_admin_token"); setLoggedIn(false); }}>Logout</button>

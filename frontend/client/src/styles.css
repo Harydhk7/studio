@@ -335,6 +335,13 @@ h3 {
   letter-spacing: 0;
 }
 
+.process-grid h3 {
+  font-size: 1.08rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
 .vsco-gallery {
   columns: 3;
   column-gap: 6px;
@@ -1452,6 +1459,25 @@ textarea {
   display: block;
   margin-bottom: 14px;
   width: 100%;
+}
+
+.package-features {
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.package-features li {
+  border-bottom: 1px solid #edf0f4;
+  padding: 7px 0;
+}
+
+.package-features li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
 }
 
 @media (max-width: 900px) {
