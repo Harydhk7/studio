@@ -8,57 +8,26 @@
     "heroImage": "/images/portfolio.jpeg"
   },
   "services": [
-    {
-      "id": "svc-wedding",
-      "title": "Wedding Photography",
-      "description": "Full-day ritual, candid, portrait, and reception coverage.",
-      "price": "Custom quote",
-      "active": true
-    },
-    {
-      "id": "svc-prewedding",
-      "title": "Pre-Wedding Shoots",
-      "description": "Location planning and relaxed couple portraits with a cinematic finish.",
-      "price": "Custom quote",
-      "active": true
-    },
-    { "id": "svc-engagement", "title": "Engagement Shoot", "description": "Celebrate your promise with expressive portraits and intimate details.", "price": "Custom quote", "active": true },
-    { "id": "svc-candid-video", "title": "Candid Videography", "description": "Natural, story-led coverage of the laughter, rituals, and in-between moments.", "price": "Custom quote", "active": true },
-    { "id": "svc-maternity", "title": "Maternity Shoot", "description": "Warm, graceful portraits that celebrate this beautiful chapter.", "price": "Custom quote", "active": true },
-    { "id": "svc-puberty", "title": "Puberty Shoot", "description": "Thoughtful portraits for a meaningful family milestone.", "price": "Custom quote", "active": true },
-    { "id": "svc-birthday", "title": "Birthday Party Shoot", "description": "Joyful birthday coverage for candid memories and family portraits.", "price": "Custom quote", "active": true },
-    { "id": "svc-model", "title": "Model Photography", "description": "Editorial, portfolio, and personal-brand photography with direction.", "price": "Custom quote", "active": true },
-    { "id": "svc-podcast", "title": "Podcast Shoot", "description": "Professional photo and video coverage for podcast episodes and content.", "price": "Custom quote", "active": true },
-    { "id": "svc-newborn", "title": "Newborn Baby Shoot", "description": "Gentle, carefully planned portraits for your newest family member.", "price": "Custom quote", "active": true },
-    { "id": "svc-corporate", "title": "Corporate Events", "description": "Polished photography for conferences, launches, teams, and company events.", "price": "Custom quote", "active": true },
-    { "id": "svc-video-editing", "title": "Candid Video Editing", "description": "Cinematic editing, colour, sound, and story shaping for event footage.", "price": "Custom quote", "active": true },
-    { "id": "svc-album", "title": "Album Design", "description": "Beautifully sequenced album layouts designed around your story.", "price": "Custom quote", "active": true },
-    { "id": "svc-reels", "title": "Reels Editing", "description": "Short-form edits crafted for celebrations, announcements, and social media.", "price": "Custom quote", "active": true },
-    { "id": "svc-frames", "title": "Photo Frames", "description": "Print and frame your favourite memories for a lasting display.", "price": "Custom quote", "active": true },
-    { "id": "svc-gifts", "title": "Wedding Gifts", "description": "Thoughtful wedding keepsakes and personalised gifts for your celebrations.", "price": "Custom quote", "active": true }
+    { "id": "svc-wedding", "title": "Wedding Photography", "description": "Full-day ritual, candid, portrait, and reception coverage.", "price": "Starting from ₹34,999", "active": true },
+    { "id": "svc-prewedding", "title": "Pre-Wedding Shoot", "description": "Cinematic couple portraits planned around your locations and story.", "price": "Starting from ₹9,999", "active": true },
+    { "id": "svc-engagement", "title": "Engagement Shoot", "description": "Expressive portraits and intimate moments for your promise.", "price": "Starting from ₹14,999", "active": true },
+    { "id": "svc-puberty", "title": "Puberty Shoot", "description": "Thoughtful portraits for a meaningful family milestone.", "price": "Starting from ₹12,999", "active": true },
+    { "id": "svc-maternity", "title": "Maternity Shoot", "description": "Warm, graceful portraits that celebrate this beautiful chapter.", "price": "Starting from ₹5,999", "active": true },
+    { "id": "svc-model", "title": "Model Photography", "description": "Editorial, portfolio, and personal-brand photography with direction.", "price": "Starting from ₹5,999", "active": true },
+    { "id": "svc-podcast", "title": "Podcast Shoot", "description": "Professional photo and video coverage for podcast episodes and content.", "price": "Starting from ₹7,999", "active": true },
+    { "id": "svc-newborn", "title": "Newborn Baby Shoot", "description": "Gentle, carefully planned portraits for your newest family member.", "price": "Starting from ₹5,999", "active": true },
+    { "id": "svc-corporate", "title": "Corporate Events", "description": "Polished photography for conferences, launches, teams, and company events.", "price": "Starting from ₹7,999", "active": true },
+    { "id": "svc-frames", "title": "Photo Frames", "description": "Print and frame your favourite memories for a lasting display.", "price": "Starting from ₹499", "active": true },
+    { "id": "svc-reels", "title": "Reels Editing", "description": "Short-form edits crafted for celebrations and social media.", "price": "Starting from ₹599", "active": true },
+    { "id": "svc-gifts", "title": "Wedding Gifts", "description": "Personalised keepsakes and thoughtful wedding gifts.", "price": "Starting from ₹499", "active": true }
   ],
   "packages": [
-    {
-      "id": "pkg-classic",
-      "title": "Classic Wedding",
-      "price": "Rs. 55,000",
-      "features": "1 photographer, 1 videographer, edited photos, highlight reel",
-      "active": true
-    },
-    {
-      "id": "pkg-premium",
-      "title": "Premium Wedding",
-      "price": "Rs. 95,000",
-      "features": "Candid team, traditional team, teaser, album design, drone add-on ready",
-      "active": true
-    },
-    {
-      "id": "pkg-family",
-      "title": "Family Moments",
-      "price": "Rs. 18,000",
-      "features": "2-hour session, edited gallery, print-ready portraits",
-      "active": true
-    }
+    { "id": "pkg-birthday-basic", "title": "Birthday Package - Basic", "price": "₹13,999", "features": "Traditional photo; 20-22 sheet HD album; 12×18 photo frame and calendar; unlimited photos in drive", "active": true },
+    { "id": "pkg-birthday-standard", "title": "Birthday Package - Standard", "price": "₹20,999", "features": "Traditional photo and video; 22-25 sheet HD album; 12×18 photo frame and calendar; video highlights; 32 GB pendrive", "active": true },
+    { "id": "pkg-birthday-premium", "title": "Birthday Package - Premium", "price": "₹28,999", "features": "Traditional photo, candid photo and traditional video; 22-30 sheet premium album; 16×24 photo frame and calendar; video highlights; 32 GB pendrive", "active": true },
+    { "id": "pkg-baby-basic", "title": "Baby Shower Package - Basic", "price": "₹14,999", "features": "Traditional photo; 12×36 HD album with 22 sheets; 12×18 photo frame; calendar; photos in drive", "active": true },
+    { "id": "pkg-baby-standard", "title": "Baby Shower Package - Standard", "price": "₹22,999", "features": "Traditional photo and video; 12×36 premium 25-sheet album; 10 edited photos; 12×18 photo frame; calendar; 32 GB pendrive", "active": true },
+    { "id": "pkg-baby-premium", "title": "Baby Shower Package - Premium", "price": "₹29,999", "features": "Traditional photo, candid video and 5-minute highlights; premium box album with 30 sheets; 20 edited photos; 16×24 photo frame; 2 calendars; 32 GB pendrive", "active": true }
   ],
   "slides": [
     { "id": "slide-1", "image": "/images/slides/slide-1.webp", "caption": "", "active": true, "order": 1 },
