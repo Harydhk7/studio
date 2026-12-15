@@ -61,9 +61,11 @@
     }
   ],
   "slides": [
-    { "id": "slide-1", "image": "/images/portfolio.jpeg", "caption": "", "active": true, "order": 1 },
-    { "id": "slide-2", "image": "/images/babyshower.jpeg", "caption": "", "active": true, "order": 2 },
-    { "id": "slide-3", "image": "/images/babyshoot.jpeg", "caption": "", "active": true, "order": 3 }
+    { "id": "slide-1", "image": "/images/slides/slide-1.webp", "caption": "", "active": true, "order": 1 },
+    { "id": "slide-2", "image": "/images/slides/slide-2.webp", "caption": "", "active": true, "order": 2 },
+    { "id": "slide-3", "image": "/images/slides/slide-3.webp", "caption": "", "active": true, "order": 3 },
+    { "id": "slide-4", "image": "/images/slides/slide-4.webp", "caption": "", "active": true, "order": 4 },
+    { "id": "slide-5", "image": "/images/slides/slide-5.webp", "caption": "", "active": true, "order": 5 }
   ],
   "galleries": [
     {

@@ -88,9 +88,11 @@ const fallback = {
     heroImage: "/images/portfolio.jpeg",
   },
   slides: [
-    { id: "fallback-slide-1", image: "/images/portfolio.jpeg", caption: "", active: true, order: 1 },
-    { id: "fallback-slide-2", image: "/images/babyshower.jpeg", caption: "", active: true, order: 2 },
-    { id: "fallback-slide-3", image: "/images/babyshoot.jpeg", caption: "", active: true, order: 3 },
+    { id: "fallback-slide-1", image: "/images/slides/slide-1.webp", caption: "", active: true, order: 1 },
+    { id: "fallback-slide-2", image: "/images/slides/slide-2.webp", caption: "", active: true, order: 2 },
+    { id: "fallback-slide-3", image: "/images/slides/slide-3.webp", caption: "", active: true, order: 3 },
+    { id: "fallback-slide-4", image: "/images/slides/slide-4.webp", caption: "", active: true, order: 4 },
+    { id: "fallback-slide-5", image: "/images/slides/slide-5.webp", caption: "", active: true, order: 5 },
   ],
   vscoPhotos: [
     { id: "fallback-vsco-1", image: "/images/portfolio.jpeg", active: true },
@@ -301,7 +303,13 @@ function HeroSlider({ slides }) {
     <div className="hero-slider">
       {slides.map((slide, i) => (
         <div key={slide.id} className={`hero-slide${i === current ? " active" : ""}`}>
-          <img src={assetUrl(slide.image) || slide.image} alt={slide.caption || ""} />
+          <img
+            src={assetUrl(slide.image) || slide.image}
+            alt={slide.caption || ""}
+            loading={i === 0 ? "eager" : "lazy"}
+            fetchPriority={i === 0 ? "high" : "auto"}
+            decoding="async"
+          />
         </div>
       ))}
       {slides.length > 1 && (
