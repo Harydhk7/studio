@@ -1,6 +1,6 @@
-# Spot Freeze Photography
+# SpotFreeze Photography
 
-Spot Freeze is a Vite/React photography frontend with a small Express API for enquiries and studio administration.
+SpotFreeze is a Vite/React photography frontend with a small Express API for enquiries and studio administration.
 
 ## Project structure
 

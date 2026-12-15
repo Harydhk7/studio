@@ -43,7 +43,7 @@ export const process = [
 export const testimonials = [
   {
     quote:
-      "The pictures turned out beautiful. We are so glad we chose Spot Freeze Photography for this important moment in our life.",
+      "The pictures turned out beautiful. We are so glad we chose SpotFreeze Photography for this important moment in our life.",
     name: "Varalakshmi & Karthik",
     event: "Wedding Album",
   },
