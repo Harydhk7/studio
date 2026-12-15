@@ -114,12 +114,12 @@ const fallback = {
     { id: "fallback-gifts", title: "Wedding Gifts", description: "Personalised keepsakes and thoughtful wedding gifts.", price: "Starting from ₹499" },
   ],
   packages: [
+    { id: "fallback-wedding-silver", title: "Wedding Package - Silver", price: "₹47,999", features: "Traditional photo - 2 sessions; traditional video - 2 sessions; premium 45+ sheet album; wedding video in pendrive; 2 photo frames; 2 calendars; pre-wedding or post-wedding shoot complimentary" },
+    { id: "fallback-wedding-gold", title: "Wedding Package - Gold", price: "₹67,999", features: "Traditional photo - 2 sessions; traditional video - 2 sessions; candid photo - 1 session; drone coverage - 1 session; premium 50+ sheet album; wedding video in pendrive; 2 photo frames; 2 calendars; pre-wedding or post-wedding shoot complimentary" },
+    { id: "fallback-wedding-platinum", title: "Wedding Package - Platinum", price: "₹97,999", features: "Traditional photo - 2 sessions; traditional video - 2 sessions; candid photo - 2 sessions; candid video - 1 session; drone coverage - 1 session; premium 55+ sheet album; wedding video in hard disk; 2 photo frames; 2 calendars; pre-wedding or post-wedding shoot complimentary" },
     { id: "fallback-birthday-basic", title: "Birthday Package - Basic", price: "₹13,999", features: "Traditional photo; 20-22 sheet HD album; 12×18 photo frame and calendar; unlimited photos in drive" },
     { id: "fallback-birthday-standard", title: "Birthday Package - Standard", price: "₹20,999", features: "Traditional photo and video; 22-25 sheet HD album; 12×18 photo frame and calendar; video highlights; 32 GB pendrive" },
     { id: "fallback-birthday-premium", title: "Birthday Package - Premium", price: "₹28,999", features: "Traditional photo, candid photo and traditional video; 22-30 sheet premium album; 16×24 photo frame and calendar; video highlights; 32 GB pendrive" },
-    { id: "fallback-baby-basic", title: "Baby Shower Package - Basic", price: "₹14,999", features: "Traditional photo; 12×36 HD album with 22 sheets; 12×18 photo frame; calendar; photos in drive" },
-    { id: "fallback-baby-standard", title: "Baby Shower Package - Standard", price: "₹22,999", features: "Traditional photo and video; 12×36 premium 25-sheet album; 10 edited photos; 12×18 photo frame; calendar; 32 GB pendrive" },
-    { id: "fallback-baby-premium", title: "Baby Shower Package - Premium", price: "₹29,999", features: "Traditional photo, candid video and 5-minute highlights; premium box album with 30 sheets; 20 edited photos; 16×24 photo frame; 2 calendars; 32 GB pendrive" },
   ],
   galleries: [
     { id: "fallback-wedding-story", title: "Wedding Stories", image: "/images/portfolio.jpeg", category: "Wedding" },
